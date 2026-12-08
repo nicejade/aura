@@ -11,6 +11,7 @@
     <PlayArcade />
     <BlueOSDocs />
     <ScrollZoom />
+    <WechatMarkdown />
     <OpenSource />
     <HorizontalScroll />
     <FAQSection />
@@ -29,6 +30,7 @@ import LifeSpent from '../components/LifeSpent.vue'
 import PlayArcade from '../components/PlayArcade.vue'
 import BlueOSDocs from '../components/BlueOSDocs.vue'
 import ScrollZoom from './../components/ScrollZoom.vue'
+import WechatMarkdown from '../components/WechatMarkdown.vue'
 import OpenSource from '../components/OpenSource.vue'
 import HorizontalScroll from '../components/HorizontalScroll.vue'
 import NiceShare from '../components/NiceShare.vue'
@@ -48,6 +50,7 @@ export default {
     Banner,
     ScrollReveal,
     ScrollZoom,
+    WechatMarkdown,
     Wechats,
     OpenSource,
     HorizontalScroll,

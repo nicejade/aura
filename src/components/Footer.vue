@@ -89,6 +89,10 @@ const footerInfoArr = [
         url: 'https://github.com/nicejade/nicelinks-vue-client'
       },
       {
+        title: '公众号排版',
+        url: 'https://wechat.jeffjade.com/'
+      },
+      {
         title: '曼妙句子',
         url: 'https://github.com/nicejade/read.lovejade.cn'
       },
@@ -99,6 +103,10 @@ const footerInfoArr = [
 			{ 
         title: '时空旅行', 
         url: 'https://github.com/nicejade/spacetime-travel' 
+      },
+      { 
+        title: '在线编辑', 
+        url: 'https://markdown.lovejade.cn/' 
       },
     ]
   },
@@ -128,7 +136,11 @@ const footerInfoArr = [
       {
         title: '玉桃文飨轩',
         url: 'https://share.lovejade.cn/'
-      }
+      },
+      {
+        title: '蓝河文档馆',
+        url: 'https://blueos.niceshare.site/'
+      },
     ]
   },
   {
@@ -151,12 +163,16 @@ const footerInfoArr = [
         url: 'https://www.niceshare.site/#在线服务'
       },
       {
-        title: '终端工具',
-        url: 'https://www.niceshare.site/#终端工具'
+        title: '编码开发',
+        url: 'https://www.niceshare.site/#编码开发'
       },
       {
         title: '智能代理',
         url: 'https://www.niceshare.site/#智能代理'
+      },
+      {
+        title: '终端工具',
+        url: 'https://www.niceshare.site/#终端工具'
       }
     ]
   }
