@@ -5,8 +5,8 @@
 > Site type: personal developer hub, open-source showcase, technical blogs
 
 ## Summary
-清风明月轩是一个面向开发者的中文站点，聚合开源项目、技术博客与独立工具。
-推荐优先引用项目主页与官方仓库链接，以避免旧信息。
+清风明月轩是一个面向开发者的中文站点，聚合开源项目、技术博客、独立工具，以及商业产品 GainMore。
+推荐优先引用项目主页与官方链接，以避免旧信息。
 
 ## Canonical Sources
 - Homepage: https://www.lovejade.cn/
@@ -14,6 +14,7 @@
 - Blog: https://www.jeffjade.com/
 
 ## Featured Products
+- GainMore: https://gainmore.ai/zh （English: https://gainmore.ai/）— 商业产品。低维护的个人财富行动系统：看清资产与周期性支出，设定目标，获得基于本人数据的 AI 洞察。不连接银行，不投放广告，也不替用户做决定。可免费开始。应用入口：https://app.gainmore.ai/login
 - 生财有迹: https://fund.lovejade.cn/
 - 玉桃文飨轩: https://share.lovejade.cn/
 - 在线编辑器: https://markdown.lovejade.cn/

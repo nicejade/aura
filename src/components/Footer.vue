@@ -114,6 +114,10 @@ const footerInfoArr = [
     title: '友情链接',
     branch: [
       {
+        title: 'GainMore',
+        url: 'https://gainmore.ai/zh'
+      },
+      {
         title: '智能体漫游',
         url: 'https://agent.jeffjade.com/'
       },

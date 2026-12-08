@@ -1,6 +1,7 @@
 <template>
   <main class="page-container" role="main">
     <Banner />
+    <GainMore />
     <Wechats />
     <ScrollReveal />
     <NiceShare />
@@ -22,6 +23,7 @@
 
 <script>
 import Banner from './../components/Banner.vue'
+import GainMore from '../components/GainMore.vue'
 import ScrollReveal from '../components/ScrollReveal.vue'
 import Wechats from '../components/Wechats.vue'
 import GPTWordbook from './../components/GPTWordbook.vue'
@@ -48,6 +50,7 @@ export default {
 
   components: {
     Banner,
+    GainMore,
     ScrollReveal,
     ScrollZoom,
     WechatMarkdown,
