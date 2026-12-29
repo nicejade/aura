@@ -13,7 +13,7 @@
           <h2 id="gainmore-title" class="gm-title vivo-blod-font">GainMore</h2>
         </div>
         <p class="gm-tagline">
-          洞悉财富，
+          增长财富，
           <em class="gm-em">获得更多</em>
           <svg
             class="gm-underline"
@@ -28,10 +28,9 @@
 
       <div class="gm-stage">
         <div class="gm-copy">
-          <p class="gm-lead">低维护的个人财富行动系统</p>
+          <p class="gm-lead">看清财富全貌</p>
           <p class="gm-body">
-            看清资金现状，设定目标，付诸行动，并获得基于您真实数据的 AI
-            洞察。在同一个私密工作区整理资产、目标与笔记，追踪周期性支出，把财务事实变成下一步值得做的事。
+            统一管理资产、负债、周期性支出、目标与笔记。借助数据洞察与 AI 助手，助您善用资源。
           </p>
           <ul class="gm-principles">
             <li v-for="item in principles" :key="item">{{ item }}</li>
@@ -53,7 +52,7 @@
             </a>
           </div>
           <p class="gm-trust">
-            免费开始 · 无需连接银行 ·
+            免费开始 · 不连接银行 ·
             <a href="https://gainmore.ai/" target="_blank" rel="noopener noreferrer">English</a>
           </p>
         </div>
@@ -89,7 +88,7 @@
             <span class="gm-bar-fill"></span>
           </div>
           <div class="gm-ai">
-            <span>AI 洞察</span>
+            <span>AI 助手</span>
             <p>三项周期性支出功能重叠。合并之后，有机会更早达成目标。建议始终只是建议。</p>
           </div>
           <p class="gm-note">示例数据 — 并非真实</p>
@@ -173,10 +172,10 @@
     goalTarget: '¥18,000',
   })
 
-  const PRINCIPLES = Object.freeze(['无需连接银行', '不投放广告', '数据不被出售', 'AI 不替您决定'])
+  const PRINCIPLES = Object.freeze(['不连接银行', '没有广告', '决策始终由您掌握'])
 
   const STEPS = Object.freeze([
-    { title: '记录事实', desc: '记下资产账户和周期性支出。余额变了就更新，没变也可以确认。' },
+    { title: '记录事实', desc: '记下资产、负债和周期性支出。余额变了就更新，没变也可以确认。' },
     { title: '发现机会', desc: '浮现最有影响力的下一步。依据是规则，不是直觉。' },
     { title: '采取行动', desc: '完成、推迟或忽略。每个决定都和依据一起留下。' },
     { title: '回顾与学习', desc: '月度回顾比较前后变化，再决定要调整什么。' },
@@ -185,8 +184,8 @@
   const FEATURES = Object.freeze([
     {
       key: 'wealth',
-      title: '洞悉财富',
-      desc: '记录跨账户、跨币种的余额。净值、配置和变化，每次更新都留下一份快照。',
+      title: '财富全貌',
+      desc: '记录跨账户、跨币种的资产与负债。净值、配置和变化，每次更新都留下一份快照。',
     },
     {
       key: 'expenses',
@@ -205,8 +204,8 @@
     },
     {
       key: 'ai',
-      title: 'AI 洞察',
-      desc: '整理事实并给出建议。只在您点击后运行，绝不会交易、取消或代替您行动。',
+      title: 'AI 助手',
+      desc: '借助数据洞察给出建议。只在您点击后运行，绝不会交易、取消或代替您行动。',
     },
   ])
 
