@@ -89,10 +89,6 @@ const footerInfoArr = [
         url: 'https://github.com/nicejade/nicelinks-vue-client'
       },
       {
-        title: '公众号排版',
-        url: 'https://wechat.jeffjade.com/'
-      },
-      {
         title: '曼妙句子',
         url: 'https://github.com/nicejade/read.lovejade.cn'
       },
@@ -113,10 +109,6 @@ const footerInfoArr = [
   {
     title: '友情链接',
     branch: [
-      {
-        title: 'GainMore',
-        url: 'https://gainmore.ai/zh'
-      },
       {
         title: '智能体漫游',
         url: 'https://agent.jeffjade.com/'
